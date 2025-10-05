@@ -1,0 +1,300 @@
+/* AllFloralNormalDetails.css - Grid layout (3 cards/row), compact, professional */
+
+.floral-request-list {
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.floral-request-list h3 {
+  font-weight: 600;
+  font-size: 1.4rem;
+  color: #212529;
+  border-bottom: 1.5px solid #dee2e6;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.request-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: flex-start;
+  padding: 15px;
+}
+
+.request-card {
+text-align: left;
+  flex: 0 0 32%;
+  max-width: 32%;
+  background: #fff;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.07);
+  transition: box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.request-card:hover {
+  box-shadow: 0 4px 8px rgb(0 0 0 / 0.12);
+}
+
+.request-card h5 {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #343a40;
+  text-align: center;
+}
+
+.request-card p {
+    text-align: left;
+  margin-bottom: 0.25rem;
+  font-size: 0.875rem;
+  color: #495057;
+  line-height: 1.3;
+}
+
+.request-card ul {
+  padding-left: 2rem;
+  margin-bottom: 0.8rem;
+  margin-top: 0.8rem;
+}
+
+.request-card li {
+  font-size: 0.9rem;
+}
+
+.admin-response,
+.admin-form {
+  background-color: #f5f7fa;
+  border-radius: 0.4rem;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  border: 1px solid #ced4da;
+  font-size: 0.875rem;
+}
+
+.admin-form label {
+  font-weight: 500;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #495057;
+}
+
+.admin-form .form-control {
+  font-size: 0.875rem;
+  border-radius: 0.35rem;
+  padding: 0.25rem 0.5rem;
+  margin-bottom: 0.7rem;
+  min-height: 32px;
+}
+
+.admin-form textarea {
+  min-height: 60px;
+}
+
+.admin-form .btn-success {
+  font-size: 0.85rem;
+  padding: 0.4rem 1rem;
+  font-weight: 600;
+  border-radius: 0.35rem;
+  letter-spacing: 0.02em;
+}
+
+/* Responsive grid adjustments */
+@media (max-width: 992px) {
+  .request-card {
+    flex: 1 1 calc(50% - 1rem);
+  }
+}
+
+@media (max-width: 576px) {
+  .request-card {
+    flex: 1 1 100%;
+  }
+
+  .floral-request-list h3 {
+    font-size: 1.2rem;
+  }
+}
+
+
+/*--------------------------------*/
+.special-requests-container {
+  padding: 2rem;
+  background-color: #f8f9fa;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.special-requests-container h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #212529;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #dee2e6;
+  padding-bottom: 0.5rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.requests-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.requests-table thead {
+  background-color: #343a40;
+  color: #fff;
+}
+
+.requests-table th,
+.requests-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.requests-table .hover-row:hover {
+  background-color: #f1f3f5;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.requests-table button {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+  border-radius: 0.3rem;
+  transition: background-color 0.2s ease;
+}
+
+
+.view-reply {
+  background-color: #f9f9f9;
+  border-left: 5px solid #007bff;
+  border-radius: 8px;
+  width: 50%;
+  margin:auto;
+}
+
+.view-reply p {
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+.view-reply h5{
+  text-align: center;
+}
+
+.decor-popup {
+  position: absolute;
+  background-color: white;
+  border: 1px solid #ccc;
+  z-index: 100;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.reply-form{
+  width: 50%;
+  margin:auto;
+}
+
+.btn-secondary{
+  width: 20%;
+  margin-left: 40%;
+  margin-bottom: 10px;
+}
+
+.btn-secondary:hover{
+  background-color: #343a40;
+}
+
+.btn-success{
+  width: 20%;
+  margin-left: 40%;
+  margin-bottom: 10px;
+  background-color: #007bff;
+}
+
+/*-----------*/
+
+.main-floral-type-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(550px, 1fr)); /* 3 per row */
+  gap: 20px;
+  padding: 20px;
+  padding-left: 5%;
+}
+
+
+.floral-type-container:hover {
+  transform: translateY(-5px);
+}
+.floral-type-container {
+  background-color: #fff;
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin: 10px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.floral-type-container img{
+  width: 100%;
+  height: 40vh;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.floral-type-container button{
+  margin:10px;
+  width: 100px;
+}
+
+.floral-type-container p{
+text-align: left;
+line-height: 0.5px;;
+}
+
+.floral-type-container input{
+  margin-left: 15px;
+  width: 90%;
+  margin-bottom: 5px;;
+}
+
+/*---------------*/
+
+.view-decors-btn{
+ margin-top: 20px;
+ margin-left: 40%;
+ padding: 10px;
+ background-color: #007bff;
+}
+.FloralDecorMain h5{
+ margin: 30px;
+ color:rgb(31, 31, 175);
+ font-weight: bold;
+ margin-left:45%;
+}
+
+.FloralDecorMain h3{
+ margin-top: 30px;
+ color: #007bff;
+  font-weight: bold;
+  margin-left:42%;
+}
+

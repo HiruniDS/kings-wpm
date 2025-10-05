@@ -1,0 +1,199 @@
+.multi-step-form {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.multi-step-form h2,
+.multi-step-form h4 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  color: #06101f;
+}
+
+.multi-step-form .card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.multi-step-form .card:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.multi-step-form .btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 12px;
+  transition: all 0.25s ease;
+}
+.multi-step-form .btn-success{
+  margin: auto;
+  display: block;
+}
+.multi-step-form .btn-outline-secondary {
+  border: 2px solid #cdd4da;
+  color: #34495e;
+  background: transparent;
+}
+
+.multi-step-form .btn-outline-secondary:hover,
+.multi-step-form .btn-outline-secondary:focus {
+  background: #f5f8fa;
+  color: #2c3e50;
+  border-color: #b0bec5;
+}
+
+.multi-step-form .btn-success {
+  background: #27ae60;
+  border: none;
+  color: white;
+}
+
+.multi-step-form .btn-success:hover {
+  background: #1e8449;
+}
+
+.multi-step-form .btn-primary {
+  background: #2980b9;
+  border: none;
+  color: white;
+}
+
+.multi-step-form .btn-primary:hover {
+  background: #2471a3;
+}
+
+.multi-step-form .btn-secondary {
+  background: #7f8c8d;
+  border: none;
+  color: white;
+}
+
+.multi-step-form .btn-secondary:hover {
+  background: #616a6b;
+}
+
+.multi-step-form .progress {
+  border-radius: 20px;
+  overflow: hidden;
+  background: #e9ecef;
+}
+
+.multi-step-form .progress-bar {
+  height: 10px;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.multi-step-form .alert {
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.multi-step-form input[type="file"] {
+  border: 2px dashed #bdc3c7;
+  padding: 1rem;
+  border-radius: 10px;
+  transition: border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.multi-step-form input[type="file"]:hover {
+  border-color: #2980b9;
+}
+
+.multi-step-form img {
+  transition: transform 0.3s ease;
+}
+
+.multi-step-form img:hover {
+  transform: scale(1.05);
+}
+
+.multi-step-form .list-unstyled li {
+  margin-bottom: 0.6rem;
+  font-size: 1.05rem;
+}
+
+.multi-step-form .text-primary {
+  color: #2c3e50 !important;
+}
+
+@media (max-width: 576px) {
+  .multi-step-form .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
+
+.section-title {
+  font-weight: 600;
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  color: #2c6e49; 
+  border-left: 6px solid #9be7a5; 
+  padding-left: 10px;
+}
+
+.booking-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: #f4f9f4; 
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 0.1);
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.25rem;
+  align-items: center;
+}
+
+.booking-details {
+  flex: 2 1 400px;
+  border-left: 5px solid #4caf50; 
+  padding-left: 15px;
+  color: #2e4d25;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.booking-details p{
+  text-align: left;
+}
+
+.booking-date {
+  flex: 1 1 220px;
+  background-color: #d7e9f7; 
+  border-left: 5px solid #3a8dde; 
+  padding: 10px 15px;
+  border-radius: 5px;
+  color: #1c3d72; 
+  font-size: 0.9rem;
+  text-align: left;
+  
+}
+
+.booking-images {
+  flex-basis: 100%;
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.booking-img-placeholder {
+  width: 80px;
+  height: 80px;
+  border: 1px solid #9be7a5;
+  border-radius: 6px;
+  background: #e6f2e6; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 11px;
+  color: #4caf50;
+  overflow: hidden;
+  text-align: center;
+  padding: 5px;
+  user-select: none;
+  cursor: default;
+}

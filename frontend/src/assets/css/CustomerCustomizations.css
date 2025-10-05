@@ -1,0 +1,109 @@
+.mainDiv{
+    margin:auto;
+    width: 90%;
+    margin-top: 100px;
+    padding:50px;
+}
+
+.subContainer2 image{
+    width: 100px;
+    height: 100px;
+
+}
+
+.BasicInfoDiv{
+  padding-left: 200px;
+  padding-right: 200px;
+}
+
+/* Container */
+.customizations-container {
+  padding: 2rem;
+  font-family: 'Inter', 'Helvetica', sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Grid for cards */
+.customizations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+  gap: 1.5rem;
+}
+
+/* Responsive: 2 per row on medium screens, 1 on small screens */
+@media (max-width: 1024px) {
+  .customizations-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 640px) {
+  .customizations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Card Styling */
+.cardDiv {
+  background-color: #f6fcfa;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cardDiv:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Title */
+.cardDiv h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #111827;
+  text-align: center;
+}
+
+/* Card Details */
+.cardDiv h6 {
+  font-size: 0.95rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+/* Button Styling */
+.cardDiv button {
+  margin-top: 1rem;
+  margin-left: 35%;
+  background-color: #3b82f6;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cardDiv button:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+}
+
+
+.imageContainer{
+    width:200px;
+    height: 200px;
+}
+
+.imageContainer .image{
+    width:80%;
+    height: 80%;
+}
+
+input, select{
+  margin-top: 10px;
+  margin-bottom: 10px;
+}

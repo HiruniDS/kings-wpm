@@ -1,0 +1,262 @@
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.hero-section {
+  height: 100vh;
+  overflow: hidden;
+  margin: 20px;
+  border: none;
+  border-radius: 10px;
+}
+
+.hero-img {
+  object-fit: cover;
+  height: 100%;
+  filter: brightness(0.6);
+}
+
+.hero-overlay {
+  top: 0;
+  left: 0;
+  background: rgba(6, 16, 31, 0.4); 
+}
+
+.hero-content {
+  max-width: 800px;
+  padding: 0 1rem;
+}
+
+.hero-section .btn {
+  min-width: 160px;
+}
+
+
+.home-page .hero-section .btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #061021;
+  transform: scale(1.05);
+  box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.2);
+}
+
+.home-page .hero-section .btn-warning:hover {
+  background-color: #ffdd57;
+  color: #061021;
+  transform: scale(1.05);
+  box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.2);
+}
+
+
+
+
+.hero-content h1, 
+.hero-content p, 
+.hero-content .btn {
+  animation: fadeInUp 1s ease forwards;
+  opacity: 0;
+}
+.hero-content h1 { animation-delay: 0.3s; }
+.hero-content p { animation-delay: 0.6s; }
+.hero-content .btn { animation-delay: 0.9s; }
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+
+
+.home-page .container #eventsCarousel {
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.2);
+}
+
+.home-page .container #eventsCarousel .carousel-inner .carousel-item img {
+  height: 450px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.home-page .container #eventsCarousel .carousel-inner .carousel-item:hover img {
+  transform: scale(1.03);
+}
+
+.home-page .container #eventsCarousel .carousel-caption {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  border-radius: 0.75rem;
+  padding: 1rem 2rem;
+}
+
+.home-page .container #eventsCarousel .carousel-caption h3,
+.home-page .container #eventsCarousel .carousel-caption p {
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.home-page .container #eventsCarousel .carousel-caption .btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0.5rem 1.5rem rgba(0,0,0,0.2);
+}
+
+.home-page .container #eventsCarousel .carousel-control-prev-icon,
+.home-page .container #eventsCarousel .carousel-control-next-icon {
+  width: 3rem;
+  height: 3rem;
+  background-size: 100%, 100%;
+}
+
+.home-page .container #eventsCarousel .carousel-control-prev:hover,
+.home-page .container #eventsCarousel .carousel-control-next:hover {
+  transform: scale(1.2);
+}
+
+
+.home-page .carousel-container {
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.2);
+}
+
+.home-page .carousel-container .carousel .slide img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.home-page .carousel-container .carousel .slide:hover img {
+  transform: scale(1.03);
+}
+
+.home-page .carousel-container .carousel .legend {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0 0 1rem 1rem;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.4);
+}
+
+.home-page .carousel-container .carousel .slide:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.home-page .carousel-container .carousel .slide:hover {
+  background: transparent;
+}
+
+
+.stat-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.stat-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.3);
+}
+
+.gold-text {
+  color: #FFD700; 
+}
+.bg-dark-blue {
+  background-color: #061021; 
+}
+
+
+.home-page .testimonials {
+  padding: 3rem 0;
+}
+
+.home-page .testimonials h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #061021;
+  margin-bottom: 3rem;
+  
+}
+
+.home-page .testimonial-card {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  max-width: 350px;
+  margin: 0 auto;
+  height: 400px;
+}
+
+.home-page .testimonial-card:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.home-page .testimonial-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  display: block;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.home-page .testimonial-card .fst-italic {
+  font-size: 1.1rem;
+  color: #6c757d;
+  margin-bottom: 1rem;
+}
+
+.home-page .stars {
+  display: flex;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.home-page .stars svg {
+  font-size: 1.3rem;
+}
+
+.home-page .testimonial-card p.fw-bold {
+  font-size: 1rem;
+  color: #343a40;
+  margin-top: 1rem;
+}
+
+
+.feature-img {
+  transition: transform 0.4s ease;
+}
+.feature-img:hover {
+  transform: scale(1.05);
+}
+
+.location-info {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.location-info span {
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.location-info i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.location-info div:hover i {
+  transform: scale(1.2);
+}
+.location-info div:hover span {
+  color: #343a40;
+}
+

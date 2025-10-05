@@ -1,0 +1,88 @@
+.about-page h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #2c3e50;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #8e44ad;
+  margin-bottom: 15px;
+}
+
+.about-page p.lead {
+  color: #555;
+  line-height: 1.7;
+}
+
+.img-fluid {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img-fluid:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.about-page {
+  scroll-behavior: smooth;
+}
+
+
+.about-page .section-title {
+  position: relative;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.about-page .section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #d4af37; 
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+
+.about-page .row {
+  animation: fadeIn 1s ease both;
+}
+
+.about-page .p-4,
+.about-page .bg-light {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 0 20px rgba(226, 0, 181, 0.5);
+}
+
+.about-page .p-4:hover,
+.about-page .bg-light:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 30px rgba(226, 0, 181, 0.7);
+}
+
+
+.about-page .btn {
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .about-page .section-title::after {
+    width: 40px;
+    height: 3px;
+  }
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

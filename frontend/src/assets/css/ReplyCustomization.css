@@ -1,0 +1,312 @@
+/* ===========================
+   General Layout
+=========================== */
+.reply-container {
+  padding: 2rem;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.reply-container h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #1a202c;
+  
+}
+
+/* ===========================
+   Table Styling
+=========================== */
+.reply-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  background-color: rgba(32, 31, 31, 0.6);
+}
+
+.reply-table thead {
+  background-color: rgba(32, 31, 31, 0.6);
+}
+
+.reply-table th,
+.reply-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.reply-table th {
+  font-weight: 600;
+  color: #374151;
+}
+
+.reply-table tr:hover {
+ background-color: rgba(58, 57, 57, 0.6);
+}
+
+/* ===========================
+   Buttons
+=========================== */
+.btn {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  text-align: center;
+  margin: 10px;
+  width: 100px;
+}
+
+.btn-blue {
+  background-color: #2563eb;
+  color: #fff;
+}
+.btn-blue:hover {
+  background-color: #1e40af;
+}
+
+.btn-gray {
+  background-color: #07872b;
+  color: #fff;
+}
+.btn-gray:hover {
+  background-color: #374151;
+}
+
+.btn-green {
+  background-color: #16a34a;
+  color: #fff;
+}
+.btn-green:hover {
+  background-color: #15803d;
+}
+
+.btn-red {
+  background-color: #dc2626;
+  color: #fff;
+}
+.btn-red:hover {
+  background-color: #b91c1c;
+}
+
+/* ===========================
+   Modal Overlay
+=========================== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.5);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+/* ===========================
+   Modal Box
+=========================== */
+.modal-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.8rem;
+  width: 90%;
+  max-width: 1000px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  animation: fadeIn 0.25s ease;
+}
+
+.modal-box h3,
+.modal-box h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* ===========================
+   Form Fields
+=========================== */
+.modal-box label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: #374151;
+}
+
+.modal-box input[type="text"],
+.modal-box textarea,
+.modal-box input[type="file"] {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.modal-box input:focus,
+.modal-box textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.2);
+}
+
+/* ===========================
+   Attachments List
+=========================== */
+.attachment-list {
+  margin-top: 0.5rem;
+  list-style: disc inside;
+  font-size: 0.85rem;
+}
+
+.attachment-list a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.attachment-list a:hover {
+  color: #1e40af;
+}
+
+/* ===========================
+   Images Preview
+=========================== */
+.image-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.image-grid img {
+  width: 80px;
+  height: 80px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.2s ease;
+}
+
+.image-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* ===========================
+   Animations
+=========================== */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-5px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+
+/*=====================================================*/
+.sub-topics{
+    text-decoration:underline;
+}
+
+.sub-sub-topics{
+    text-decoration:underline;
+    text-align: left;
+    color: black;
+    text-transform:uppercase;
+    font-weight: bold;
+}
+
+.container1{
+    display:flex;
+}
+
+.container1 .sub1,.container1 .sub2 {
+    flex: 1;
+    padding:10px;
+}
+
+.container1 .sub1 p,.container1 .sub2 p{
+    text-align: left;
+    background-color: #f8f6f6;
+    padding: 2px;
+    margin: 7px;
+    border-radius: 5px;
+}
+
+.imageContainer{
+    width:200px;
+    height: 200px;
+}
+
+.imageContainer .image{
+    width:80%;
+    height: 80%;
+}
+
+.image-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+  cursor: zoom-out;
+}
+
+.image-modal-content img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,15 @@
+.full-screen-img {
+  width: 100vw;   /* Full width of the screen */
+  height: 100vh;  /* Full height of the screen */
+  object-fit: cover; /* Makes the image cover without distortion */
+  display: block; 
+    margin: auto;
+}
+
+.half-screen-img {
+  width: 80vw;   /* Full width of the screen */
+  height: 80vh;  /* Full height of the screen */
+  object-fit: cover; /* Makes the image cover without distortion */
+  display: block; 
+  margin: auto;
+}

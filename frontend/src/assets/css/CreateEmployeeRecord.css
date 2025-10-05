@@ -1,0 +1,76 @@
+.record-container {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr; /* left text smaller, form bigger */
+  gap: 40px;
+  align-items: start;
+}
+
+.record-left {
+  padding: 20px;
+  width: 500px;
+  margin-left: 100px;
+}
+
+.record-right {
+  padding: 20px;
+}
+
+.form-record {
+   background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #333;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two columns */
+  gap: 20px;
+}
+
+.form-grid label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.form-grid input,
+.form-grid select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: transparent;
+  color: #fff;
+}
+
+.btn-save {
+  margin-top: 20px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #0d8abc, #084d74);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-save:hover {
+  background: linear-gradient(90deg, #084d74, #0d8abc);
+}
+
+.salary-tips {
+  padding: 20px;
+  border-left: 4px solid #0d8abc;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.salary-tips ul li {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+}
